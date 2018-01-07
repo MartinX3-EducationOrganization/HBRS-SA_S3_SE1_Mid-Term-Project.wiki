@@ -7,11 +7,11 @@
     WS 2017 / 2018
 </h1>
 
-<p align="center">
-    <b>Mid-Term</b>
-    </br>
-    (Freiwillige Bearbeitung und Abgabe bis: Donnerstag, den 25 .01.2018, <b>18:00 Uhr</b>)
-</p>
+<h3 align="center">
+    Mid-Term
+
+    Freiwillige Bearbeitung und Abgabe bis: Donnerstag, den 25 .01.2018, <b>18:00 Uhr</b>
+</h3>
 
 **Zusammenfassung:**
 In der Übung Nr. 4-2 sowie 8-2 haben sie das Prio-Tool entwickelt, mit dem man User
