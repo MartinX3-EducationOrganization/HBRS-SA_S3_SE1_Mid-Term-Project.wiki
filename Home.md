@@ -9,7 +9,7 @@
 
 **[Ergebnisvorstellung](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Ergebnisvorstellung)**
 
-**[Erwartung an das Ergebnis](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Ergebnis)**
+**[Erwartung an das Ergebnis](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Ergebniserwartung)**
 
 **Zusammenfassung:**
 In der Übung Nr. 4-2 sowie 8-2 haben sie das Prio-Tool entwickelt, mit dem man User
