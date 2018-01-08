@@ -5,7 +5,7 @@
 </p>
 </br>
 
-**(Technische Anforderungen)[Technische Anforderungen.md]**
+**[Technische Anforderungen](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Technische-Anforderungen)**
 
 **(Vorstellung des Ergebnisses)[Ergebnisvorstellung.md]**
 
