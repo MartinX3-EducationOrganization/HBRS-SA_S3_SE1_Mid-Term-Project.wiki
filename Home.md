@@ -36,15 +36,15 @@ anhand einer Metrik bewerten. Diese Metrik (eine Funktion) nimmt eine User Story
 Eingabe und liefert ein Maß für die Qualität der User Story.
 
 **Funktionale Anforderungen:**
-</br>
+
 (User Story MD 1)[UserStory MD 1.md]
-</br>
+
 Weitere Defizite, die zu einer prozentualen Herabstufung der Qualität einer User Story
 führen, _können_ sie gerne selber definieren und als Algorithmus implementieren.
-</br>
+
 Falls ein Akteur in einer User Story nicht bekannt ist, so kann er in ihrem System
 hinzugefügt werden. Dazu dient folgende User Story:
-</br>
+
 (User Story MD 2)[UserStory MD 2.md]
-</br>
+
 (User Story MD 3)[UserStory MD 3.md]
