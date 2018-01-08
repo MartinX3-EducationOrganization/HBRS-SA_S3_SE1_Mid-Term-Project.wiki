@@ -1,9 +1,6 @@
-<p align="center">
-    <b>Mid-Term</b>
-    </br>
-    Freiwillige Bearbeitung und Abgabe bis: Donnerstag, den 25 .01.2018, <b>18:00 Uhr</b>
-</p>
-</br>
+**Mid-Term**
+
+Freiwillige Bearbeitung und Abgabe bis: Donnerstag, den 25 .01.2018, **18:00 Uhr**
 
 **[Technische Anforderungen](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Technische-Anforderungen)**
 
