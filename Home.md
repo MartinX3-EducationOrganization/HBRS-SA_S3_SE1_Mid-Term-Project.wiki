@@ -7,10 +7,9 @@
 
 **[Technische Anforderungen](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Technische-Anforderungen)**
 
-**(Vorstellung des Ergebnisses)[Ergebnisvorstellung.md]**
+**[Ergebnisvorstellung](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Ergebnisvorstellung)**
 
-**(Erwartung an das Ergebnis)[Ergebniserwartung.md]**
-
+**[Erwartung an das Ergebnis](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/Ergebnis)**
 
 **Zusammenfassung:**
 In der Übung Nr. 4-2 sowie 8-2 haben sie das Prio-Tool entwickelt, mit dem man User
@@ -37,7 +36,7 @@ Eingabe und liefert ein Maß für die Qualität der User Story.
 
 **Funktionale Anforderungen:**
 
-(User Story MD 1)[UserStory MD 1.md]
+[User Story MD 1](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/UserStory-MD-1)
 
 Weitere Defizite, die zu einer prozentualen Herabstufung der Qualität einer User Story
 führen, _können_ sie gerne selber definieren und als Algorithmus implementieren.
@@ -45,6 +44,6 @@ führen, _können_ sie gerne selber definieren und als Algorithmus implementiere
 Falls ein Akteur in einer User Story nicht bekannt ist, so kann er in ihrem System
 hinzugefügt werden. Dazu dient folgende User Story:
 
-(User Story MD 2)[UserStory MD 2.md]
+[User Story MD 2](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/UserStory-MD-3)
 
-(User Story MD 3)[UserStory MD 3.md]
+[User Story MD 3](https://github.com/MartinX3/Mid-Term-Project_HBRS-SA_S3_SE1/wiki/UserStory-MD-3)
